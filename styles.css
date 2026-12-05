@@ -785,7 +785,6 @@ button {
 .royal-art-frame img {
   width: 100%;
   height: auto;
-  mix-blend-mode: multiply;
   filter: drop-shadow(0 14px 26px rgba(36, 11, 18, 0.14));
 }
 
