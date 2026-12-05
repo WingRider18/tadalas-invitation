@@ -168,10 +168,14 @@
   if (gate && openBtn) {
     if (new URLSearchParams(window.location.search).get("direct") === "1") {
       gate.classList.add("is-opened");
+      gate.style.display = "none";
     }
     openBtn.addEventListener("click", () => {
       gate.classList.add("is-opened");
       burstPetals(80);
+      setTimeout(() => {
+        gate.style.display = "none";
+      }, 1250);
     });
   }
 
@@ -332,6 +336,7 @@
   /* ------------------------------------------------------------------------
      Scroll Reveal & Active Chapter Dock
      ------------------------------------------------------------------------ */
+  const isDirect = new URLSearchParams(window.location.search).get("direct") === "1";
   const revealObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
@@ -341,9 +346,15 @@
         }
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0.05 }
   );
-  document.querySelectorAll("[data-reveal]").forEach((el) => revealObserver.observe(el));
+  document.querySelectorAll("[data-reveal]").forEach((el) => {
+    if (isDirect) {
+      el.classList.add("is-visible");
+    } else {
+      revealObserver.observe(el);
+    }
+  });
 
   const dockLinks = document.querySelectorAll(".dock-link");
   const chapterObserver = new IntersectionObserver(
