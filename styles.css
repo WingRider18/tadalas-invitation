@@ -681,24 +681,56 @@ button {
 }
 
 /* ==========================================================================
-   Chapter I: Hero Prologue
+   Chapter I: Full-Bleed Indian Destination Palace Hero
    ========================================================================== */
 .hero-chapter {
-  padding: 48px 24px 72px;
-  min-height: min(760px, calc(100vh - 104px));
+  position: relative;
+  padding: 56px 24px 68px;
+  min-height: min(760px, calc(100vh - 96px));
   display: flex;
   align-items: center;
+  overflow: hidden;
+  background: linear-gradient(180deg, #fcf6e9 0%, #f7ebd4 100%);
+}
+
+.hero-palace-layer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 60%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-palace-layer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 62%;
+}
+
+.hero-palace-layer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #fcf6e9 0%, rgba(252, 246, 233, 0.72) 14%, rgba(252, 246, 233, 0) 38%),
+    linear-gradient(180deg, rgba(252, 246, 233, 0.35) 0%, transparent 16%, transparent 86%, rgba(247, 235, 212, 0.9) 100%);
 }
 
 .hero-grid {
+  position: relative;
+  z-index: 2;
   display: grid;
-  grid-template-columns: 1.08fr 0.92fr;
-  gap: 54px;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 32px;
   align-items: center;
 }
 
 .hero-copy {
   text-align: left;
+  max-width: 560px;
 }
 
 .hero-om {
@@ -1694,6 +1726,37 @@ button {
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 960px) {
+  .hero-chapter {
+    flex-direction: column;
+    padding: 0 0 44px;
+    min-height: auto;
+  }
+
+  .hero-palace-layer {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    order: -1;
+  }
+
+  .hero-palace-layer img {
+    object-position: center 55%;
+  }
+
+  .hero-palace-layer::after {
+    background:
+      linear-gradient(180deg, rgba(252, 246, 233, 0.65) 0%, rgba(252, 246, 233, 0) 24%, rgba(252, 246, 233, 0) 74%, #fcf6e9 100%);
+  }
+
+  .hero-chapter .chapter-inner {
+    margin-top: -10px;
+    padding: 0 20px;
+  }
+
+  .hero-spacer {
+    display: none;
+  }
+
   .hero-grid,
   .diptych-grid,
   .rings-feature,
@@ -1706,6 +1769,7 @@ button {
 
   .hero-copy {
     text-align: center;
+    margin: 0 auto;
   }
 
   .hero-date-pills,
@@ -1820,11 +1884,37 @@ button {
 
   .hero-chapter {
     min-height: auto;
-    padding: 24px 16px 48px;
+    padding: 0 0 36px;
+    flex-direction: column;
+  }
+
+  .hero-palace-layer {
+    position: relative;
+    width: 100%;
+    height: 460px;
+    order: -1;
+  }
+
+  .hero-palace-layer img {
+    object-position: center 62%;
+  }
+
+  .hero-palace-layer::after {
+    background:
+      linear-gradient(180deg, rgba(252, 246, 233, 0.78) 0%, rgba(252, 246, 233, 0) 26%, rgba(252, 246, 233, 0) 76%, #fcf6e9 100%);
+  }
+
+  .hero-chapter .chapter-inner {
+    padding: 0 16px;
+    margin-top: -10px;
   }
 
   .hero-grid {
-    gap: 28px;
+    gap: 16px;
+  }
+
+  .hero-spacer {
+    display: none;
   }
 
   .hero-om {
