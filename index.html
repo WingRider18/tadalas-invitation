@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#15050a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Tadala’s Marriage Invitation — Chaitanya &amp; Harshitha</title>
+    <meta
+      name="description"
+      content="Tadala’s Marriage Invitation: With the blessings of our families, Sri Krishna Chaitanya &amp; Teja Harshitha invite you to their Wedding (10 Dec 2026, Vijayawada) &amp; Reception (13 Dec 2026, Visakhapatnam)."
+    />
+
+    <!-- WhatsApp, iMessage, Telegram & Social Share Thumbnail -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tadala’s Marriage Invitation" />
+    <meta property="og:title" content="Tadala’s Marriage Invitation — Chaitanya &amp; Harshitha" />
+    <meta
+      property="og:description"
+      content="Wedding: Thu, 10 Dec 2026 · 7:55 PM (Vijayawada) | Reception: Sun, 13 Dec 2026 · 7:00 PM (Visakhapatnam). Tap to unfold the royal invitation."
+    />
+    <meta property="og:url" content="https://wingrider18.github.io/tadalas-invitation/" />
+    <meta property="og:image" content="https://wingrider18.github.io/tadalas-invitation/og-image.jpg" />
+    <meta property="og:image:secure_url" content="https://wingrider18.github.io/tadalas-invitation/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Tadala’s Marriage Invitation — Chaitanya &amp; Harshitha" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tadala’s Marriage Invitation — Chaitanya &amp; Harshitha" />
+    <meta
+      name="twitter:description"
+      content="Wedding on 10 Dec 2026 in Vijayawada &amp; Reception on 13 Dec 2026 in Visakhapatnam."
+    />
+    <meta name="twitter:image" content="https://wingrider18.github.io/tadalas-invitation/og-image.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="./og-image.jpg" />
+    <link rel="apple-touch-icon" href="./og-image.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Ambient Candlelight Bokeh -->
+    <div class="ambient-bokeh" aria-hidden="true">
+      <div class="bokeh-orb orb-1"></div>
+      <div class="bokeh-orb orb-2"></div>
+      <div class="bokeh-orb orb-3"></div>
+    </div>
+
+    <!-- Falling Jasmine, Gold-Leaf & Sparkle Canvas -->
+    <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+    <!-- 3D Split Royal Doors + Wax-Seal Reveal -->
+    <div class="envelope-gate" id="envelope-gate" role="dialog" aria-modal="true" aria-label="Open wedding invitation">
+      <div class="gate-door gate-door-left" aria-hidden="true"></div>
+      <div class="gate-door gate-door-right" aria-hidden="true"></div>
+
+      <div class="envelope-card">
+        <svg class="gate-mandala" viewBox="0 0 200 200" aria-hidden="true">
+          <g fill="none" stroke="#d4af37" stroke-width="0.6">
+            <circle cx="100" cy="100" r="92" stroke-dasharray="3 3" />
+            <circle cx="100" cy="100" r="76" />
+            <circle cx="100" cy="100" r="56" stroke-dasharray="2 4" />
+            <polygon points="100,12 122,78 188,100 122,122 100,188 78,122 12,100 78,78" />
+            <polygon points="100,12 122,78 188,100 122,122 100,188 78,122 12,100 78,78" transform="rotate(45 100 100)" />
+          </g>
+        </svg>
+
+        <p class="envelope-mantra">॥ श्री गणेशाय नमः ॥</p>
+        <p class="envelope-kicker">TADALA’S MARRIAGE INVITATION</p>
+        <h2 class="envelope-title gold-shimmer-text">Chaitanya <em>&amp;</em> Harshitha</h2>
+        <p class="envelope-dates">10 &amp; 13 DECEMBER 2026</p>
+        <button class="wax-seal-btn" id="open-seal-btn" type="button" aria-label="Break wax seal to open invitation">
+          <span class="wax-seal-inner">
+            <span class="wax-monogram">C♥H</span>
+            <span class="wax-cta">OPEN</span>
+          </span>
+        </button>
+        <p class="envelope-hint">Tap the golden wax seal to part the doors</p>
+      </div>
+    </div>
+
+    <!-- Top Auspicious Strip -->
+    <div class="blessing-strip">
+      <span>॥ शुभमस्तु ॥</span>
+      <span>TADALA’S MARRIAGE INVITATION</span>
+      <span>॥ श्री गणेशाय नमः ॥</span>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="site-header">
+      <a href="#prologue" class="brand">
+        <span class="brand-seal">C&amp;H</span>
+        <span class="brand-text">
+          <strong>TADALA’S MARRIAGE INVITATION</strong>
+          <small>CHAITANYA &amp; HARSHITHA · DEC 2026</small>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button class="icon-pill" id="header-share-btn" type="button">Share</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Chapter I: The Prologue -->
+      <section class="chapter hero-chapter" id="prologue" data-chapter="prologue">
+        <div class="chapter-inner hero-grid">
+          <div class="hero-copy" data-reveal>
+            <div class="hero-om">
+              <span>ॐ</span>
+              <span>TADALA’S MARRIAGE INVITATION</span>
+            </div>
+            <h1 class="gold-shimmer-text">Chaitanya <em>&amp;</em><br />Harshitha</h1>
+            <p class="hero-sub">invite you to celebrate the beginning of forever</p>
+
+            <div class="hero-date-pills">
+              <div class="date-pill">
+                <small>SHUBHA MUHURTHAM</small>
+                <strong>Thu, 10 Dec 2026 · Vijayawada</strong>
+              </div>
+              <div class="date-pill">
+                <small>RECEPTION</small>
+                <strong>Sun, 13 Dec 2026 · Visakhapatnam</strong>
+              </div>
+            </div>
+
+            <div class="hero-live-timer" id="hero-next-timer">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span id="hero-timer-text">Loading countdown…</span>
+            </div>
+
+            <div class="hero-cta-row">
+              <a class="btn-gold" href="#celebrations">Explore Celebrations</a>
+              <a class="btn-outline" href="#memories">View Memories</a>
+            </div>
+          </div>
+
+          <div class="hero-arch-wrap" data-reveal>
+            <div class="temple-arch-frame" data-tilt>
+              <div class="temple-arch-inner">
+                <img
+                  src="./assets/web/couple-rings.jpg"
+                  alt="Chaitanya and Harshitha exchanging engagement rings"
+                />
+              </div>
+            </div>
+            <div class="arch-floating-badge">SAVE THE DATES · DEC 2026</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter II: The Couple & Families -->
+      <section class="chapter chapter-ivory" id="couple" data-chapter="couple">
+        <div class="chapter-inner">
+          <div class="chapter-heading" data-reveal>
+            <span class="eyebrow">CHAPTER II · TWO HEARTS</span>
+            <h2>Two families, <i>one sacred</i> journey.</h2>
+            <p>
+              With the blessings of our elders and the warmth of our loved ones, we joyfully
+              invite you to grace the union of Chaitanya and Harshitha.
+            </p>
+            <div class="royal-divider" aria-hidden="true">✦</div>
+          </div>
+
+          <div class="diptych-grid" data-reveal>
+            <article class="cameo-card" data-tilt>
+              <div class="cameo-arch">
+                <img src="./assets/web/groom-portrait.jpg" alt="Sri Krishna Chaitanya" />
+              </div>
+              <span class="cameo-role">THE GROOM</span>
+              <h3>Sri Krishna Chaitanya</h3>
+              <p class="cameo-lineage">Elder son of</p>
+              <p class="cameo-parents">
+                Sri Lakshmana Sudhakar<br />&amp; Smt. Satya Padma
+              </p>
+            </article>
+
+            <div class="diptych-emblem" aria-hidden="true">♥</div>
+
+            <article class="cameo-card" data-tilt>
+              <div class="cameo-arch">
+                <img src="./assets/web/bride-portrait.jpg" alt="Teja Harshitha" />
+              </div>
+              <span class="cameo-role">THE BRIDE</span>
+              <h3>Teja Harshitha</h3>
+              <p class="cameo-lineage">Elder daughter of</p>
+              <p class="cameo-parents">
+                Sri Maddala Srinivasa Raman<br />&amp; Smt. Vijaya Nirmala
+              </p>
+            </article>
+          </div>
+
+          <div class="rings-feature" data-reveal>
+            <div class="rings-photo">
+              <img
+                src="./assets/web/ceremony-rings.jpg"
+                alt="Traditional engagement rings on auspicious rice platter with roses and betel leaves"
+              />
+            </div>
+            <div class="rings-note">
+              <span class="eyebrow">THE PROMISE</span>
+              <h3>Bound by <i>tradition</i>, blessed with joy.</h3>
+              <p>
+                From the sacred akshintalu and jasmine garlands of our engagement to the
+                mantras of our Muhurtham, every ritual is brighter with your presence. Come
+                share a meal, a smile, and your blessings as we step into our new life
+                together.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter III: Live Occasion Countdowns -->
+      <section class="chapter" id="countdowns" data-chapter="countdowns">
+        <div class="chapter-inner">
+          <div class="chapter-heading" data-reveal>
+            <span class="eyebrow">CHAPTER III · OCCASION TIMERS</span>
+            <h2>Counting every <i>heartbeat</i> until we celebrate.</h2>
+            <p>
+              Live countdowns to both our Wedding Muhurtham in Vijayawada and our Reception
+              evening in Visakhapatnam.
+            </p>
+            <div class="royal-divider" aria-hidden="true">✦</div>
+          </div>
+
+          <div class="timers-grid">
+            <article class="timer-card" data-reveal>
+              <span class="timer-status" id="wedding-status">OCCASION 01 · UPCOMING</span>
+              <h3>The Wedding Muhurtham</h3>
+              <p class="timer-meta">Thursday, 10 December 2026 · 7:55 PM IST · Vijayawada</p>
+              <div class="countdown-boxes" id="wedding-timer">
+                <div class="cd-unit">
+                  <div class="cd-ring">
+                    <svg viewBox="0 0 68 68"><circle class="ring-bg" cx="34" cy="34" r="30" /><circle class="ring-fg" cx="34" cy="34" r="30" data-ring="days" /></svg>
+                    <span class="cd-value" data-unit="days">00</span>
+                  </div>
+                  <span class="cd-label">DAYS</span>
+                </div>
+                <div class="cd-unit">
+                  <div class="cd-ring">
+                    <svg viewBox="0 0 68 68"><circle class="ring-bg" cx="34" cy="34" r="30" /><circle class="ring-fg" cx="34" cy="34" r="30" data-ring="hours" /></svg>
+                    <span class="cd-value" data-unit="hours">00</span>
+                  </div>
+                  <span class="cd-label">HOURS</span>
+                </div>
+                <div class="cd-unit">
+                  <div class="cd-ring">
+                    <svg viewBox="0 0 68 68"><circle class="ring-bg" cx="34" cy="34" r="30" /><circle class="ring-fg" cx="34" cy="34" r="30" data-ring="mins" /></svg>
+                    <span class="cd-value" data-unit="mins">00</span>
+                  </div>
+                  <span class="cd-label">MINS</span>
+                </div>
+                <div class="cd-unit">
+                  <div class="cd-ring">
+                    <svg viewBox="0 0 68 68"><circle class="ring-bg" cx="34" cy="34" r="30" /><circle class="ring-fg" cx="34" cy="34" r="30" data-ring="secs" /></svg>
+                    <span class="cd-value" data-unit="secs">00</span>
+                  </div>
+                  <span class="cd-label">SECS</span>
+                </div>
+              </div>
+              <button class="btn-outline" type="button" data-ics="wedding">
+                + Add Wedding to Calendar
+              </button>
+            </article>
+
+            <article class="timer-card" data-reveal>
+              <span class="timer-status" id="reception-status">OCCASION 02 · UPCOMING</span>
+              <h3>The Wedding Reception</h3>
+              <p class="timer-meta">Sunday, 13 December 2026 · 7:00 PM IST · Visakhapatnam</p>
+              <div class="countdown-boxes" id="reception-timer">
+                <div class="cd-unit">
+                  <div class="cd-ring">
+                    <svg viewBox="0 0 68 68"><circle class="ring-bg" cx="34" cy="34" r="30" /><circle class="ring-fg" cx="34" cy="34" r="30" data-ring="days" /></svg>
+                    <span class="cd-value" data-unit="days">00</span>
+                  </div>
+                  <span class="cd-label">DAYS</span>
+                </div>
+                <div class="cd-unit">
+                  <div class="cd-ring">
+                    <svg viewBox="0 0 68 68"><circle class="ring-bg" cx="34" cy="34" r="30" /><circle class="ring-fg" cx="34" cy="34" r="30" data-ring="hours" /></svg>
+                    <span class="cd-value" data-unit="hours">00</span>
+                  </div>
+                  <span class="cd-label">HOURS</span>
+                </div>
+                <div class="cd-unit">
+                  <div class="cd-ring">
+                    <svg viewBox="0 0 68 68"><circle class="ring-bg" cx="34" cy="34" r="30" /><circle class="ring-fg" cx="34" cy="34" r="30" data-ring="mins" /></svg>
+                    <span class="cd-value" data-unit="mins">00</span>
+                  </div>
+                  <span class="cd-label">MINS</span>
+                </div>
+                <div class="cd-unit">
+                  <div class="cd-ring">
+                    <svg viewBox="0 0 68 68"><circle class="ring-bg" cx="34" cy="34" r="30" /><circle class="ring-fg" cx="34" cy="34" r="30" data-ring="secs" /></svg>
+                    <span class="cd-value" data-unit="secs">00</span>
+                  </div>
+                  <span class="cd-label">SECS</span>
+                </div>
+              </div>
+              <button class="btn-outline" type="button" data-ics="reception">
+                + Add Reception to Calendar
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter IV: Celebrations & Venues -->
+      <section class="chapter chapter-ivory" id="celebrations" data-chapter="celebrations">
+        <div class="chapter-inner">
+          <div class="chapter-heading" data-reveal>
+            <span class="eyebrow">CHAPTER IV · SAVE THE DATES</span>
+            <h2>Two cities, <i>one</i> celebration of love.</h2>
+            <p>We would be deeply honoured by your gracious presence and blessings.</p>
+            <div class="royal-divider" aria-hidden="true">✦</div>
+          </div>
+
+          <div class="events-grid">
+            <article class="event-card" data-reveal>
+              <div>
+                <div class="event-top">
+                  <span class="eyebrow">WEDDING CEREMONY</span>
+                  <span class="event-num">01</span>
+                </div>
+                <h3>Shubha Muhurtham</h3>
+                <p class="event-venue">24 K Golden Events Convention Hall</p>
+                <p class="event-address">
+                  Enikepadu, Prasadampadu, Vijayawada, Andhra Pradesh, India
+                </p>
+                <div class="event-specs">
+                  <div>
+                    <small>Thursday</small>
+                    <strong>10 Dec 2026</strong>
+                  </div>
+                  <div>
+                    <small>Muhurtham</small>
+                    <strong>7:55 PM</strong>
+                  </div>
+                  <div>
+                    <small>Dinner</small>
+                    <strong>7:00 PM onwards</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="event-actions">
+                <a
+                  class="btn-burgundy"
+                  href="https://www.google.com/maps/search/?api=1&query=24+K+Golden+Events+Convention+Hall,+Enikepadu,+Prasadampadu,+Vijayawada,+Andhra+Pradesh,+India"
+                >
+                  Google Maps →
+                </a>
+                <a
+                  class="btn-paper-outline"
+                  href="maps://?q=24+K+Golden+Events+Convention+Hall,+Enikepadu,+Prasadampadu,+Vijayawada,+Andhra+Pradesh,+India"
+                >
+                  Apple Maps
+                </a>
+                <button
+                  class="btn-paper-outline"
+                  type="button"
+                  data-copy-address="24 K Golden Events Convention Hall, Enikepadu, Prasadampadu, Vijayawada, Andhra Pradesh, India"
+                >
+                  Copy Address
+                </button>
+                <button class="btn-paper-outline" type="button" data-ics="wedding">
+                  Save Date (.ics)
+                </button>
+              </div>
+            </article>
+
+            <article class="event-card" data-reveal>
+              <div>
+                <div class="event-top">
+                  <span class="eyebrow">EVENING RECEPTION</span>
+                  <span class="event-num">02</span>
+                </div>
+                <h3>Wedding Reception</h3>
+                <p class="event-venue">VMRDA Vuda Children's Theatre</p>
+                <p class="event-address">
+                  Sinpuram Junction, Visakhapatnam, Andhra Pradesh, India
+                </p>
+                <div class="event-specs">
+                  <div>
+                    <small>Sunday</small>
+                    <strong>13 Dec 2026</strong>
+                  </div>
+                  <div>
+                    <small>Event Time</small>
+                    <strong>7:00 PM</strong>
+                  </div>
+                  <div>
+                    <small>Dinner</small>
+                    <strong>7:30 PM onwards</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="event-actions">
+                <a
+                  class="btn-burgundy"
+                  href="https://www.google.com/maps/search/?api=1&query=VMRDA+Vuda+Childrens+Theatre,+Siripuram+Junction,+Visakhapatnam,+Andhra+Pradesh,+India"
+                >
+                  Google Maps →
+                </a>
+                <a
+                  class="btn-paper-outline"
+                  href="maps://?q=VMRDA+Vuda+Childrens+Theatre,+Siripuram+Junction,+Visakhapatnam,+Andhra+Pradesh,+India"
+                >
+                  Apple Maps
+                </a>
+                <button
+                  class="btn-paper-outline"
+                  type="button"
+                  data-copy-address="VMRDA Vuda Children's Theatre, Siripuram Junction, Visakhapatnam, Andhra Pradesh, India"
+                >
+                  Copy Address
+                </button>
+                <button class="btn-paper-outline" type="button" data-ics="reception">
+                  Save Date (.ics)
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter V: Memories & Keepsake Card -->
+      <section class="chapter" id="memories" data-chapter="memories">
+        <div class="chapter-inner">
+          <div class="chapter-heading" data-reveal>
+            <span class="eyebrow">CHAPTER V · GALLERY</span>
+            <h2>Our <i>cherished</i> moments.</h2>
+            <p>Tap any polaroid to view it full-screen.</p>
+            <div class="royal-divider" aria-hidden="true">✦</div>
+          </div>
+
+          <div class="memories-masonry" id="polaroid-grid">
+            <figure class="polaroid-card span-6" data-reveal data-index="0">
+              <img src="./assets/web/couple-rings.jpg" alt="The Ring Exchange" loading="lazy" />
+              <figcaption class="polaroid-caption">
+                <strong>The Ring Exchange</strong>
+                <span>ENGAGEMENT</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card span-6" data-reveal data-index="1">
+              <img src="./assets/web/blessings.jpg" alt="Elders Showering Akshintalu" loading="lazy" />
+              <figcaption class="polaroid-caption">
+                <strong>Elders’ Blessings</strong>
+                <span>AKSHINTALU</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card portrait" data-reveal data-index="2">
+              <img src="./assets/web/bride-portrait.jpg" alt="Teja Harshitha" loading="lazy" />
+              <figcaption class="polaroid-caption">
+                <strong>Teja Harshitha</strong>
+                <span>THE BRIDE</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card portrait" data-reveal data-index="3">
+              <img src="./assets/web/groom-portrait.jpg" alt="Sri Krishna Chaitanya" loading="lazy" />
+              <figcaption class="polaroid-caption">
+                <strong>Sri Krishna Chaitanya</strong>
+                <span>THE GROOM</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card" data-reveal data-index="4">
+              <img src="./assets/web/ceremony-rings.jpg" alt="Sacred Rings & Betel Leaves" loading="lazy" />
+              <figcaption class="polaroid-caption">
+                <strong>Sacred Promises</strong>
+                <span>RITUALS</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card" data-reveal data-index="5">
+              <img src="./assets/web/groom-parents.jpg" alt="Moments of Grace with Elders" loading="lazy" />
+              <figcaption class="polaroid-caption">
+                <strong>Wrapped in Grace</strong>
+                <span>FAMILY</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card" data-reveal data-index="6">
+              <img src="./assets/web/siblings-joy.jpg" alt="Celebration with Siblings and Loved Ones" loading="lazy" />
+              <figcaption class="polaroid-caption">
+                <strong>Smiles &amp; Togetherness</strong>
+                <span>CHERISHED</span>
+              </figcaption>
+            </figure>
+
+            <figure class="polaroid-card" data-reveal data-index="7">
+              <img src="./assets/web/family-joy.jpg" alt="Both Families Together" loading="lazy" />
+              <figcaption class="polaroid-caption">
+                <strong>Two Families as One</strong>
+                <span>CELEBRATION</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="keepsake-box" data-reveal>
+            <div class="keepsake-preview">
+              <span class="eyebrow">OFFICIAL KEEPSAKE</span>
+              <h4>Chaitanya <i>&amp;</i> Harshitha</h4>
+              <p class="timer-meta" style="margin-bottom: 0">10 &amp; 13 DECEMBER 2026</p>
+            </div>
+            <div class="keepsake-copy">
+              <span class="eyebrow">PRINTABLE INVITATION</span>
+              <h3>Keep a copy of our wedding card.</h3>
+              <p>
+                View or download our traditional invitation card PDF to save on your phone or
+                share with elders in the family.
+              </p>
+              <div class="hero-cta-row">
+                <a class="btn-gold" href="./Tadala'sInvitation.pdf">
+                  View Invitation PDF
+                </a>
+                <a
+                  class="btn-outline"
+                  href="./Tadala'sInvitation.pdf"
+                  download="Tadala'sInvitation.pdf"
+                >
+                  Download PDF
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter VI: Blessings, Share & Contact -->
+      <section class="chapter chapter-ivory" id="blessings" data-chapter="blessings">
+        <div class="chapter-inner">
+          <div class="blessings-panel" data-reveal>
+            <span class="eyebrow">CHAPTER VI · ASHIRVADAM</span>
+            <h3>May this union bloom in eternal joy.</h3>
+            <p>
+              Your presence is the most precious gift we could ask for. Tap below to shower
+              virtual akshintalu, gold dust, and marigold petals on the couple!
+            </p>
+            <button class="btn-burgundy" id="shower-blessings-btn" type="button">
+              Shower Akshintalu &amp; Blessings 🌼
+            </button>
+            <div class="blessing-count" id="blessing-feedback" aria-live="polite"></div>
+          </div>
+
+          <div class="share-contact-grid">
+            <div class="utility-card" data-reveal>
+              <span class="eyebrow">SHARE INVITATION</span>
+              <h4>Send to family &amp; friends</h4>
+              <p>
+                Share Tadala’s Marriage Invitation on WhatsApp or Messages — complete with a
+                custom invitation thumbnail.
+              </p>
+              <div class="utility-actions">
+                <a
+                  class="btn-burgundy"
+                  id="whatsapp-share-btn"
+                  href="https://wa.me/?text=Tadala's%20Marriage%20Invitation%20%E2%80%94%20Chaitanya%20%26%20Harshitha%0AWedding%3A%20Thu%2C%2010%20Dec%202026%20%C2%B7%207%3A55%20PM%20(Vijayawada)%0AReception%3A%20Sun%2C%2013%20Dec%202026%20%C2%B7%207%3A00%20PM%20(Visakhapatnam)"
+                >
+                  Share on WhatsApp
+                </a>
+                <button class="btn-paper-outline" id="copy-link-btn" type="button">
+                  Copy Link
+                </button>
+              </div>
+            </div>
+
+            <div class="utility-card" data-reveal>
+              <span class="eyebrow">FAMILY HOSPITALITY</span>
+              <h4>With warm regards &amp; assistance</h4>
+              <p>
+                For travel, timings, or any hospitality assistance regarding the celebrations,
+                please reach out to <strong>Sri Lakshmi Abhiram</strong>.
+              </p>
+              <div class="utility-actions">
+                <a class="btn-burgundy" href="tel:8639892306">Call 8639892306</a>
+                <a
+                  class="btn-paper-outline"
+                  href="https://wa.me/918639892306"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Message on WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-mark">C ♥ H</div>
+      <p>Tadala’s Marriage Invitation · Sri Krishna Chaitanya &amp; Teja Harshitha</p>
+      <small>DECEMBER 2026 · VIJAYAWADA &amp; VISAKHAPATNAM</small>
+    </footer>
+
+    <!-- Floating Chapter Dock -->
+    <nav class="chapter-dock" aria-label="Invitation Chapters">
+      <a class="dock-link is-active" href="#prologue" data-dock="prologue">Prologue</a>
+      <a class="dock-link" href="#couple" data-dock="couple">Couple</a>
+      <a class="dock-link" href="#countdowns" data-dock="countdowns">Timers</a>
+      <a class="dock-link" href="#celebrations" data-dock="celebrations">Venues</a>
+      <a class="dock-link" href="#memories" data-dock="memories">Memories</a>
+      <a class="dock-link" href="#blessings" data-dock="blessings">Share</a>
+    </nav>
+
+    <!-- Photo Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+      <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="Close">×</button>
+      <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="Previous">‹</button>
+      <div class="lightbox-body">
+        <img id="lb-img" src="" alt="" />
+        <p id="lb-caption"></p>
+      </div>
+      <button class="lb-btn lb-next" id="lb-next" type="button" aria-label="Next">›</button>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
