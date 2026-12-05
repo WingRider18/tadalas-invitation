@@ -940,17 +940,19 @@ button {
 
 .temple-arch-frame {
   position: relative;
-  padding: 14px;
-  border-radius: 240px 240px 28px 28px;
-  background: linear-gradient(155deg, rgba(250, 231, 165, 0.6), rgba(212, 175, 55, 0.18));
-  box-shadow: var(--shadow-gold);
+  padding: 8px;
+  border-radius: 240px 240px 22px 22px;
+  border: 1.5px solid #c99a2e;
+  background: #fffdf8;
+  box-shadow: 0 24px 56px rgba(36, 11, 18, 0.14);
   transition: transform 0.35s ease-out;
   transform-style: preserve-3d;
 }
 
 .temple-arch-inner {
   overflow: hidden;
-  border-radius: 226px 226px 20px 20px;
+  border-radius: 230px 230px 16px 16px;
+  border: 1px solid rgba(186, 138, 36, 0.42);
   aspect-ratio: 4 / 4.8;
   background: #1a060c;
 }
